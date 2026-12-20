@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>masked-reveal - Atlas Station 145</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; background: #fafafa; }
+    .mask { 
+      position: relative; 
+      width: 100%; 
+      height: 300px; 
+      overflow: hidden; 
+      background: #fff; 
+      border: 2px solid #ddd;
+      margin-top: 1rem;
+    }
+    .content {
+      position: relative;
+      height: 100%;
+    }
+    .word {
+      position: absolute;
+      white-space: nowrap;
+      /* NOTE: transform set via JS only - no CSS transform that conflicts with GSAP */
+    }
+    h1 { margin: 0 0 1rem 0; }
+  </style>
+</head>
+<body>
+  <h1>masked-reveal</h1>
+  
+  <p>Demonstrates the GSAP masked reveal pattern with the CSS transform bug fix.</p>
+  
+  <div class="mask">
+    <div class="content" id="reveal-content">
+      <!-- Words injected by JavaScript -->
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
